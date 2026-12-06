@@ -1,0 +1,596 @@
+{
+ "board": "Deadband Systems mk0 Rev B",
+ "driver": {
+  "part": "IS31FL3731",
+  "i2c_bus": 1,
+  "i2c_address": "0x74",
+  "pins": "SDA = GPIO2, SCL = GPIO3",
+  "vcc": "3.3 V"
+ },
+ "topology": "cross-plexed on matrix A (pins CA1-CA9), 64 of the 72 possible positions used",
+ "grid": {
+  "rows": 8,
+  "cols": 8,
+  "pitch_mm": 3.5,
+  "orientation": "seen from the top, with the HDMI and USB edge at the bottom: row 0 is the top row, col 0 the left column"
+ },
+ "led": "0603 red, about 3.2 mA per LED (R_EXT = 20 kohm)",
+ "pixels": [
+  {
+   "row": 0,
+   "col": 0,
+   "ref": "DM1",
+   "anode": "CA1",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 1,
+   "ref": "DM2",
+   "anode": "CA1",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 2,
+   "ref": "DM3",
+   "anode": "CA1",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 3,
+   "ref": "DM4",
+   "anode": "CA1",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "ref": "DM5",
+   "anode": "CA1",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 5,
+   "ref": "DM6",
+   "anode": "CA1",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 6,
+   "ref": "DM7",
+   "anode": "CA1",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 19.0
+  },
+  {
+   "row": 0,
+   "col": 7,
+   "ref": "DM8",
+   "anode": "CA1",
+   "cathode": "CA9",
+   "x_mm": 27.7,
+   "y_mm": 19.0
+  },
+  {
+   "row": 1,
+   "col": 0,
+   "ref": "DM9",
+   "anode": "CA2",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 1,
+   "ref": "DM10",
+   "anode": "CA2",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 2,
+   "ref": "DM11",
+   "anode": "CA2",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 3,
+   "ref": "DM12",
+   "anode": "CA2",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 4,
+   "ref": "DM13",
+   "anode": "CA2",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 5,
+   "ref": "DM14",
+   "anode": "CA2",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 6,
+   "ref": "DM15",
+   "anode": "CA2",
+   "cathode": "CA9",
+   "x_mm": 24.2,
+   "y_mm": 22.5
+  },
+  {
+   "row": 1,
+   "col": 7,
+   "ref": "DM16",
+   "anode": "CA2",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 22.5
+  },
+  {
+   "row": 2,
+   "col": 0,
+   "ref": "DM17",
+   "anode": "CA3",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 1,
+   "ref": "DM18",
+   "anode": "CA3",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 2,
+   "ref": "DM19",
+   "anode": "CA3",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 3,
+   "ref": "DM20",
+   "anode": "CA3",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 4,
+   "ref": "DM21",
+   "anode": "CA3",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 5,
+   "ref": "DM22",
+   "anode": "CA3",
+   "cathode": "CA9",
+   "x_mm": 20.7,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 6,
+   "ref": "DM23",
+   "anode": "CA3",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 26.0
+  },
+  {
+   "row": 2,
+   "col": 7,
+   "ref": "DM24",
+   "anode": "CA3",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 26.0
+  },
+  {
+   "row": 3,
+   "col": 0,
+   "ref": "DM25",
+   "anode": "CA4",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 1,
+   "ref": "DM26",
+   "anode": "CA4",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 2,
+   "ref": "DM27",
+   "anode": "CA4",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 3,
+   "ref": "DM28",
+   "anode": "CA4",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 4,
+   "ref": "DM29",
+   "anode": "CA4",
+   "cathode": "CA9",
+   "x_mm": 17.2,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 5,
+   "ref": "DM30",
+   "anode": "CA4",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 6,
+   "ref": "DM31",
+   "anode": "CA4",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 29.5
+  },
+  {
+   "row": 3,
+   "col": 7,
+   "ref": "DM32",
+   "anode": "CA4",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 29.5
+  },
+  {
+   "row": 4,
+   "col": 0,
+   "ref": "DM33",
+   "anode": "CA5",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 1,
+   "ref": "DM34",
+   "anode": "CA5",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 2,
+   "ref": "DM35",
+   "anode": "CA5",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 3,
+   "ref": "DM36",
+   "anode": "CA5",
+   "cathode": "CA9",
+   "x_mm": 13.7,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 4,
+   "ref": "DM37",
+   "anode": "CA5",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 5,
+   "ref": "DM38",
+   "anode": "CA5",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 6,
+   "ref": "DM39",
+   "anode": "CA5",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 33.0
+  },
+  {
+   "row": 4,
+   "col": 7,
+   "ref": "DM40",
+   "anode": "CA5",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 33.0
+  },
+  {
+   "row": 5,
+   "col": 0,
+   "ref": "DM41",
+   "anode": "CA6",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 1,
+   "ref": "DM42",
+   "anode": "CA6",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 2,
+   "ref": "DM43",
+   "anode": "CA6",
+   "cathode": "CA9",
+   "x_mm": 10.2,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 3,
+   "ref": "DM44",
+   "anode": "CA6",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 4,
+   "ref": "DM45",
+   "anode": "CA6",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 5,
+   "ref": "DM46",
+   "anode": "CA6",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 6,
+   "ref": "DM47",
+   "anode": "CA6",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 36.5
+  },
+  {
+   "row": 5,
+   "col": 7,
+   "ref": "DM48",
+   "anode": "CA6",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 36.5
+  },
+  {
+   "row": 6,
+   "col": 0,
+   "ref": "DM49",
+   "anode": "CA7",
+   "cathode": "CA8",
+   "x_mm": 3.2,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 1,
+   "ref": "DM50",
+   "anode": "CA7",
+   "cathode": "CA9",
+   "x_mm": 6.7,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 2,
+   "ref": "DM51",
+   "anode": "CA7",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 3,
+   "ref": "DM52",
+   "anode": "CA7",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 4,
+   "ref": "DM53",
+   "anode": "CA7",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 5,
+   "ref": "DM54",
+   "anode": "CA7",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 6,
+   "ref": "DM55",
+   "anode": "CA7",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 40.0
+  },
+  {
+   "row": 6,
+   "col": 7,
+   "ref": "DM56",
+   "anode": "CA7",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 40.0
+  },
+  {
+   "row": 7,
+   "col": 0,
+   "ref": "DM57",
+   "anode": "CA8",
+   "cathode": "CA9",
+   "x_mm": 3.2,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 1,
+   "ref": "DM58",
+   "anode": "CA8",
+   "cathode": "CA7",
+   "x_mm": 6.7,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 2,
+   "ref": "DM59",
+   "anode": "CA8",
+   "cathode": "CA6",
+   "x_mm": 10.2,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 3,
+   "ref": "DM60",
+   "anode": "CA8",
+   "cathode": "CA5",
+   "x_mm": 13.7,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 4,
+   "ref": "DM61",
+   "anode": "CA8",
+   "cathode": "CA4",
+   "x_mm": 17.2,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 5,
+   "ref": "DM62",
+   "anode": "CA8",
+   "cathode": "CA3",
+   "x_mm": 20.7,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 6,
+   "ref": "DM63",
+   "anode": "CA8",
+   "cathode": "CA2",
+   "x_mm": 24.2,
+   "y_mm": 43.5
+  },
+  {
+   "row": 7,
+   "col": 7,
+   "ref": "DM64",
+   "anode": "CA8",
+   "cathode": "CA1",
+   "x_mm": 27.7,
+   "y_mm": 43.5
+  }
+ ]
+}

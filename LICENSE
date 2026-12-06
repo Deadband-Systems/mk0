@@ -1,0 +1,18 @@
+Copyright (c) 2026 Deadband Systems, the hardware division of Frequency.
+All rights reserved.
+
+Everything in this repository (documentation, drawings, images, data files and
+code) is the property of Deadband Systems. No licence is granted to copy, modify,
+distribute, sell, or create derivative works from any of it, in whole or in
+part, without written permission from Deadband Systems.
+
+One narrow permission: owners of a genuine mk0 board may read these documents
+and run tools/matrix_test.py on their own mk0 board for personal use. This does
+not permit copying, redistributing or modifying the files, or using them with
+any other hardware.
+
+Viewing this repository on GitHub, and GitHub's own fork feature, are governed
+by GitHub's Terms of Service and grant no further rights.
+
+"Deadband Systems", "Frequency" and the Frequency blade mark are trademarks of Frequency.
+Raspberry Pi and Compute Module are trademarks of Raspberry Pi Ltd.
