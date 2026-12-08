@@ -38,11 +38,11 @@ mk0 turns a CM4 into a small computer with real ports: full-size HDMI, USB-A, mi
 
 ## Status
 
-Rev B: five boards built and in validation. Board 1 boots, runs FrequencyOS, and passes HDMI, USB-A, microSD, GPIO and all 64 LEDs. The first batch goes on sale once all five pass.
+Rev B: five boards built and in validation. Board 1 boots and passes HDMI, USB-A, microSD, GPIO and all 64 LEDs. The first batch goes on sale once all five pass.
 
-## FrequencyOS
+## Software
 
-mk0 also runs stock Raspberry Pi OS (64-bit). FrequencyOS is our own Linux distribution for mk0: a fullscreen desktop that owns the LED matrix from boot. Images will be posted here when they're ready for the public.
+mk0 runs stock Raspberry Pi OS (64-bit).
 
 ## Licence
 
