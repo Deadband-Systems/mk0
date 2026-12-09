@@ -4,7 +4,7 @@
 
 ![mk0 Rev B](images/mk0-revB-top.png)
 
-mk0 turns a CM4 into a small computer with real ports: full-size HDMI, USB-A, microSD, the standard 40-pin GPIO header and a 12 V barrel jack, plus a 64-pixel red LED matrix driven over I²C. Black board, ENIG gold, the Frequency blade mark on the copper.
+mk0 turns a CM4 into a small computer with real ports: full-size HDMI, USB-A, microSD, the standard 40-pin GPIO header and a 12 V barrel jack, plus a 64-pixel red LED matrix driven over I²C. Black board, ENIG gold, the blade mark on the copper.
 
 *Sound is the blade. We are the hand.*
 
@@ -50,4 +50,4 @@ mk0 runs stock Raspberry Pi OS (64-bit).
 
 ---
 
-Designed by Deadband Systems, the hardware division of Frequency. The Compute Module connector fanout is derived from Raspberry Pi's open CM4 IO Board reference design. Raspberry Pi and Compute Module are trademarks of Raspberry Pi Ltd; mk0 is not made or endorsed by Raspberry Pi Ltd.
+Designed by Deadband Systems. The Compute Module connector fanout is derived from Raspberry Pi's open CM4 IO Board reference design. Raspberry Pi and Compute Module are trademarks of Raspberry Pi Ltd; mk0 is not made or endorsed by Raspberry Pi Ltd.
